@@ -15,6 +15,6 @@ Construindo sistemas com IA, Agent Skills, automações e produtos digitais de a
 ## Onde me encontrar
 
 - **X (Twitter):** [x.com/byjohnwesley](https://x.com/byjohnwesley)
-- **TikTok:** [tiktok.com/@byjohnwesley](https://www.tiktok.com/@byjohnwesley)
-- **YouTube / Lives:** [youtube.com/@byjohnwesley](https://www.youtube.com/@byjohnwesley)
-- **Canal IA do Zero (YouTube):** [youtube.com/@iadozero](https://www.youtube.com/@iadozero)
+- **TikTok (IA do Zero):** [tiktok.com/@iadozero](https://www.tiktok.com/@iadozero)
+- **TikTok (Lives / Pessoal):** [tiktok.com/@byjohnwesley](https://www.tiktok.com/@byjohnwesley)
+- **YouTube (IA do Zero):** [youtube.com/@iadozero](https://www.youtube.com/@iadozero)
