@@ -19,16 +19,13 @@ Building AI systems, Agent Skills, automations, and high-impact digital products
 ## Connect
 
 <p>
-  <a href="https://x.com/byjohnwesley">
-    <img src="https://img.shields.io/badge/X-@byjohnwesley-0B0F17?style=for-the-badge&logo=x&logoColor=D4AF37" alt="X @byjohnwesley" />
+  <a href="https://x.com/TherealMrWesley">
+    <img src="https://img.shields.io/badge/X-@TherealMrWesley-0B0F17?style=for-the-badge&logo=x&logoColor=D4AF37" alt="X @TherealMrWesley" />
   </a>
-  <a href="https://www.tiktok.com/@ia-do-zero-by-john-wesley">
-    <img src="https://img.shields.io/badge/TikTok_IA_do_Zero-@ia--do--zero--by--john--wesley_(PT--BR)-0B0F17?style=for-the-badge&logo=tiktok&logoColor=D4AF37" alt="TikTok IA do Zero" />
+  <a href="https://www.tiktok.com/@iadozerobyjohnwesley">
+    <img src="https://img.shields.io/badge/TikTok_IA_do_Zero-@iadozerobyjohnwesley_(PT--BR)-0B0F17?style=for-the-badge&logo=tiktok&logoColor=D4AF37" alt="TikTok IA do Zero" />
   </a>
-  <a href="https://www.tiktok.com/@byjohnwesley">
-    <img src="https://img.shields.io/badge/TikTok_Lives-@byjohnwesley-0B0F17?style=for-the-badge&logo=tiktok&logoColor=D4AF37" alt="TikTok Lives @byjohnwesley" />
-  </a>
-  <a href="https://www.youtube.com/@ia-do-zero-by-john-wesley">
-    <img src="https://img.shields.io/badge/YouTube_IA_do_Zero-@ia--do--zero--by--john--wesley_(PT--BR)-0B0F17?style=for-the-badge&logo=youtube&logoColor=D4AF37" alt="YouTube IA do Zero" />
+  <a href="https://www.youtube.com/@IAdoZerobyJohnWesley">
+    <img src="https://img.shields.io/badge/YouTube_IA_do_Zero-@IAdoZerobyJohnWesley_(PT--BR)-0B0F17?style=for-the-badge&logo=youtube&logoColor=D4AF37" alt="YouTube IA do Zero" />
   </a>
 </p>
